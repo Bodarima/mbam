@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Unkempt:wght@700&display=swap');
+
+/* Corp */
+body {
+    margin: 0.5%;
+    font-family: Unkempt, cursive;
+    font-size: 1rem;
+    color : black;
+}
+/* Liens */
+a {
+    color: black;
+    text-decoration: none;
+}
+
+/* Titres en haut des pages */
+h1 {
+    font-size: 2rem;
+}
+
+/* Haut des pages */
+.head {
+    display: flex;
+    height: 9.9%;
+    width: 100%;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 1%;
+    padding-left: 1%;
+    flex-wrap: wrap;
+}
+
+/* Différenciations */
+#library {
+    background-color: #ffe59a;
+}
+#wishlist {
+    background-color: #a4c2f4ff;
+}
+#ou_est_il {
+    background-color: #f9cb9cff;
+}
+#pret {
+    background-color: #fc83cc;
+}
+
+/* Barre de recherches */
+/* Hors saisie */
+.search {
+    border: none;
+    border-radius: 2rem;
+    width: 47.7%;
+    height: 57.6%;
+    padding-left: 2rem;
+    box-sizing: border-box;
+    margin-left: auto;
+    font-family: Unkempt, cursive;
+    font-size: 1rem;
+}
+/* Lors de la saisie */
+.search:focus {
+    outline: none;
+}
+/* Différenciation */
+#library_search {
+    background-color: #fff2ccff;
+}
+
+/* Bandeau */
+.band {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    height: 6%;
+    gap: 2.3%;
+}
+/* Boite du bandeau*/
+.band_link {
+    font-size: 1.2rem;
+    height: 100%;
+    width: 27.4%;
+    text-align: center;
+}
+
+/* Filtre */
+.filter_button {
+    height: 100%;
+    width: 10.6%;
+}
+
+#filter_img {
+    width: 95%;
+    height: auto;
+}
